@@ -62,3 +62,6 @@ config.local.h
 *.zip
 *.7z
 docs/raw/
+
+# 正点原子工程的编译输出目录
+Output/
